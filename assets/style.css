@@ -1,0 +1,93 @@
+
+/* ===== SKYFARE DESIGN SYSTEM ===== */
+
+.stApp {
+    background-color: #F5F6F8;
+    color: #252B35;
+}
+
+/* Main content */
+
+.block-container {
+    max-width: 1250px;
+    padding-top: 2.5rem;
+    padding-bottom: 3rem;
+}
+
+/* Typography */
+
+h1, h2, h3 {
+    color: #202A38 !important;
+    font-weight: 650 !important;
+}
+
+p, label, .stMarkdown {
+    color: #4B5563;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background-color: #17243A;
+}
+
+[data-testid="stSidebar"] * {
+    color: #F5F7FA;
+}
+
+[data-testid="stSidebar"] hr {
+    border-color: #344258;
+}
+
+/* Sidebar radio navigation */
+
+[data-testid="stSidebar"] .stRadio label {
+    color: #E2E8F0 !important;
+}
+
+/* Buttons */
+
+.stButton > button {
+    background-color: #547A9D;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 0.65rem 1.2rem;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.stButton > button:hover {
+    background-color: #3E6386;
+    color: white;
+    border: none;
+}
+
+/* Input fields */
+
+.stSelectbox div[data-baseweb="select"],
+.stNumberInput input,
+.stTextInput input {
+    border-radius: 6px;
+}
+
+/* Metric cards */
+
+[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E8ED;
+    border-radius: 8px;
+    padding: 18px;
+}
+
+/* Dividers */
+
+hr {
+    border-color: #E1E5EA;
+}
+
+/* Captions */
+
+.stCaption {
+    color: #87909D;
+}
